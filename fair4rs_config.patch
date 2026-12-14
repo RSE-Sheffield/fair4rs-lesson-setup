@@ -1,35 +1,40 @@
 diff --git a/CITATION.cff b/CITATION.cff
-new file mode 100644
-index 0000000..5c69f4d
---- /dev/null
+index a2c8a66..22e2654 100644
+--- a/CITATION.cff
 +++ b/CITATION.cff
-@@ -0,0 +1,24 @@
-+# This CITATION.cff file was generated with cffinit.
-+# Visit https://bit.ly/cffinit to generate yours today!
-+
-+cff-version: 1.2.0
+@@ -5,7 +5,7 @@
+ # ensuring that the author list and other fields remain accurate.
+ 
+ cff-version: 1.2.0
+-title: FIXME
 +title: Lesson Title # FIXME
-+message: >-
-+  If you use this software, please cite it using the
-+  metadata from this file.
-+type: software
-+authors:
+ message: >-
+   Please cite this lesson using the information in this file
+   when you refer to it in publications, and/or if you
+@@ -13,10 +13,18 @@ message: >-
+   training material.
+ type: dataset
+ authors:
+-  - given-names: FIXME
+-    family-names: FIXME
 +  - given-names: '' # FIXME
 +    family-names: '' # FIXME
 +    email: '' # FIXME
 +    affiliation: University of Sheffield
 +    orcid: 'https://orcid.org/0000-XXXX-XXXX-XXXX' # FIXME
 +repository-code: 'https://github.com/' # FIXME
-+url: '' # FIXME
-+abstract: >-
-+  # FIXME
+ abstract: >-
+-  FIXME Replace this with a short abstract describing the
++  # FIXME Replace this with a short abstract describing the
+   lesson, e.g. its target audience and main intended
+   learning objectives.
 +keywords: # FIXME
 +  - carpentries
 +  - fair4rs
 +  - university of sheffield
-+license: CC-BY-4.0
+ license: CC-BY-4.0
 diff --git a/CODE_OF_CONDUCT.md b/CODE_OF_CONDUCT.md
-index f19b804..40bd303 100644
+index 4153dd4..40bd303 100644
 --- a/CODE_OF_CONDUCT.md
 +++ b/CODE_OF_CONDUCT.md
 @@ -3,11 +3,11 @@ title: "Contributor Code of Conduct"
@@ -43,119 +48,112 @@ index f19b804..40bd303 100644
  may be reported by following our [reporting guidelines][coc-reporting].
  
  
--[coc-reporting]: https://docs.carpentries.org/topic_folders/policies/incident-reporting.html
--[coc]: https://docs.carpentries.org/topic_folders/policies/code-of-conduct.html
+-[coc-reporting]: https://docs.carpentries.org/policies/coc/incident-reporting.html
+-[coc]: https://docs.carpentries.org/policies/coc/
 +[coc-reporting]: https://rse.shef.ac.uk/community/code_of_conduct#enforcement-guidelines
 +[coc]: https://rse.shef.ac.uk/community/code_of_conduct
 diff --git a/CONTRIBUTING.md b/CONTRIBUTING.md
-index 6c2b81c..f71bc09 100644
+index c78ad0f..416ab3b 100644
 --- a/CONTRIBUTING.md
 +++ b/CONTRIBUTING.md
-@@ -1,8 +1,6 @@
+@@ -1,19 +1,16 @@
  ## Contributing
  
--[The Carpentries][cp-site] ([Software Carpentry][swc-site], [Data
--Carpentry][dc-site], and [Library Carpentry][lc-site]) are open source
--projects, and we welcome contributions of all kinds: new lessons, fixes to
+-[The Carpentries][cp-site] ([Data Carpentry][dc-site], [HPC Carpentry][hpcc-site], [Library Carpentry][lc-site], and [Software Carpentry][swc-site]) are open source projects, and we welcome contributions of all kinds: 
+-new lessons, fixes to existing material, bug reports, and reviews of proposed changes are all welcome.
 +We welcome contributions to this open educational resource: fixes to
- existing material, bug reports, and reviews of proposed changes are all
- welcome.
++existing material, bug reports, and reviews of proposed changes are all welcome.
  
-@@ -11,15 +9,11 @@ welcome.
- By contributing, you agree that we may redistribute your work under [our
- license](LICENSE.md). In exchange, we will address your issues and/or assess
- your change proposal as promptly as we can, and help you become a member of our
--community. Everyone involved in [The Carpentries][cp-site] agrees to abide by
-+community. All contributors agree to abide by
- our [code of conduct](CODE_OF_CONDUCT.md).
+ ### Contributor Agreement
+ 
+ By contributing, you agree that we may redistribute your work under [our license](LICENSE.md).
+ In exchange, we will address your issues and/or assess your change proposal as promptly as we can, and help you become a member of our community.
+-Everyone involved in [The Carpentries][cp-site] agrees to abide by our [code of conduct](CODE_OF_CONDUCT.md).
++All contributors agree to abide by our [code of conduct](CODE_OF_CONDUCT.md).
  
  ### How to Contribute
  
--The easiest way to get started is to file an issue to tell us about a spelling
--mistake, some awkward wording, or a factual error. This is a good way to
--introduce yourself and to meet some of our community members.
+-The easiest way to get started is to file an issue to tell us about a spelling mistake, some awkward wording, or a factual error.
+-This is a good way to introduce yourself and to meet some of our community members.
 -
- 1. If you do not have a [GitHub][github] account, you can [send us comments by
-    email][contact]. However, we will be able to respond more quickly if you use
-    one of the other methods described below.
-@@ -31,48 +25,11 @@ introduce yourself and to meet some of our community members.
+ 1. If you do not have a [GitHub][github] account, you can [send us comments by email][contact]. 
+    However, we will be able to respond more quickly if you use one of the other methods described below.
  
- 3. If you are comfortable with Git, and would like to add or change material,
-    you can submit a pull request (PR). Instructions for doing this are
--   [included below](#using-github). For inspiration about changes that need to
--   be made, check out the [list of open issues][issues] across the Carpentries.
-+   [included below](#using-github).
+@@ -22,36 +19,9 @@ This is a good way to introduce yourself and to meet some of our community membe
  
- Note: if you want to build the website locally, please refer to [The Workbench
- documentation][template-doc].
+ 3. If you are comfortable with Git, and would like to add or change material, you can submit a pull request (PR). 
+    Instructions for doing this are [included below](#using-github). 
+-   For inspiration about changes that need to be made, check out the [list of open issues][issues] across the Carpentries.
  
+ If you want to build the website locally, please refer to [The Workbench documentation][template-doc].
+ 
+-All contributions should be made in accordance with our [Generative AI Contributions Policy][ai-policy].
+-
 -### Where to Contribute
 -
 -1. If you wish to change this lesson, add issues and pull requests here.
--2. If you wish to change the template used for workshop websites, please refer
--   to [The Workbench documentation][template-doc].
+-2. If you wish to change the template used for lesson websites, please refer to [The Workbench documentation][template-doc].
 -
 -
 -### What to Contribute
 -
--There are many ways to contribute, from writing new exercises and improving
--existing ones to updating or filling in the documentation and submitting [bug
--reports][issues] about things that do not work, are not clear, or are missing.
--If you are looking for ideas, please see [the list of issues for this
--repository][repo-issues], or the issues for [Data Carpentry][dc-issues],
--[Library Carpentry][lc-issues], and [Software Carpentry][swc-issues] projects.
+-There are many ways to contribute, from writing new exercises and improving existing ones to updating or filling in the documentation and submitting [bug reports][issues] about things that do not work, are not clear, or are missing.
+-If you are looking for ideas, please visit the Issues tab of the source repository, or the issues for [Data Carpentry][dc-issues], [HPC Carpentry][hpcc-issues], [Library Carpentry][lc-issues], and [Software Carpentry][swc-issues] projects.
 -
--Comments on issues and reviews of pull requests are just as welcome: we are
--smarter together than we are on our own. **Reviews from novices and newcomers
--are particularly valuable**: it's easy for people who have been using these
--lessons for a while to forget how impenetrable some of this material can be, so
--fresh eyes are always welcome.
+-Comments on issues and reviews of pull requests are just as welcome: we are smarter together than we are on our own.
+-**Reviews from novices and newcomers are particularly valuable**: 
+-it's easy for people who have been using these lessons for a while to forget how impenetrable some of this material can be, so fresh eyes are always welcome.
 -
 -### What *Not* to Contribute
 -
--Our lessons already contain more material than we can cover in a typical
--workshop, so we are usually *not* looking for more concepts or tools to add to
--them. As a rule, if you want to introduce a new idea, you must (a) estimate how
--long it will take to teach and (b) explain what you would take out to make room
--for it. The first encourages contributors to be honest about requirements; the
--second, to think hard about priorities.
+-Our lessons already contain more material than we can cover in a typical workshop, so we are usually *not* looking for more concepts or tools to add to them.
+-As a rule, if you want to introduce a new idea, you must (a) estimate how long it will take to teach and (b) explain what you would take out to make room for it.
+-The first encourages contributors to be honest about requirements; the second, to think hard about priorities.
 -
--We are also not looking for exercises or other material that only run on one
--platform. Our workshops typically contain a mixture of Windows, macOS, and
--Linux users; in order to be usable, our lessons must run equally well on all
--three.
+-We are also not looking for exercises or other material that only run on one platform.
+-Our workshops typically contain a mixture of Windows, macOS, and Linux users; in order to be usable, our lessons must run equally well on all three.
 -
  ### Using GitHub
  
- If you choose to contribute via GitHub, you may want to look at [How to
-@@ -89,22 +46,10 @@ use [GitHub flow][github-flow] to manage changes:
+ If you choose to contribute via GitHub, you may want to look at [How to Contribute to an Open Source Project on GitHub][how-contribute].
+@@ -65,32 +35,13 @@ In brief, we use [GitHub flow][github-flow] to manage changes:
  
- NB: The published copy of the lesson is usually in the `main` branch.
+ NB: The source files of the published copy of the lesson is usually in the `main` branch.
  
--Each lesson has a team of maintainers who review issues and pull requests or
--encourage others to do so. The maintainers are community volunteers, and have
--final say over what gets merged into the lesson.
--
+-Each lesson has a team of maintainers who review issues and pull requests or encourage others to do so.
+-The maintainers are community volunteers, and have final say over what gets merged into the lesson.
+ 
 -### Other Resources
 -
--The Carpentries is a global organisation with volunteers and learners all over
--the world. We share values of inclusivity and a passion for sharing knowledge,
--teaching and learning. There are several ways to connect with The Carpentries
--community listed at <https://carpentries.org/connect/> including via social
--media, slack, newsletters, and email lists. You can also [reach us by
--email][contact].
-
--[repo]: https://example.com/FIXME
--[repo-issues]: https://example.com/FIXME/issues
+-The Carpentries is a global organisation with volunteers and learners all over the world.
+-We share values of inclusivity and a passion for sharing knowledge, teaching and learning. There are several ways to connect with The Carpentries community listed at <https://carpentries.org/connect/> including via social media, slack, newsletters, and email lists. 
+-You can also [reach us by email][contact].
+-
+-[ai-policy]: https://docs.carpentries.org/policies/genai-policy.html
 -[contact]: mailto:team@carpentries.org
 +[repo]: https://github.com/<account>/<repo>#FIXME
 +[repo-issues]: https://github.com/<account>/<repo>/issues#FIXME
 +[contact]: mailto:rse@sheffield.ac.uk
  [cp-site]: https://carpentries.org/
- [dc-issues]: https://github.com/issues?q=user%3Adatacarpentry
- [dc-lessons]: https://datacarpentry.org/lessons/
+-[dc-issues]: https://github.com/issues?q=user%3Adatacarpentry
+-[dc-lessons]: https://datacarpentry.org/lessons/
+-[dc-site]: https://datacarpentry.org/
+-[discuss-list]: https://carpentries.topicbox.com/groups/discuss
+ [github]: https://github.com
+ [github-flow]: https://guides.github.com/introduction/flow/
+ [github-join]: https://github.com/join
+ [how-contribute]: https://egghead.io/courses/how-to-contribute-to-an-open-source-project-on-github
+-[hpcc-issues]: https://github.com/issues?q=user%3Ahpc-carpentry
+-[hpcc-site]: https://hpc-carpentry.org/
+-[issues]: https://carpentries.org/help-wanted-issues/
+-[lc-issues]: https://github.com/issues?q=user%3ALibraryCarpentry
+-[lc-site]: https://librarycarpentry.org/
+-[swc-issues]: https://github.com/issues?q=user%3Aswcarpentry
+-[swc-lessons]: https://software-carpentry.org/lessons/
+-[swc-site]: https://software-carpentry.org/
+ [template-doc]: https://carpentries.github.io/workbench/
 diff --git a/LICENSE.md b/LICENSE.md
-index 7632871..a5643a7 100644
+index 8b633da..18285cb 100644
 --- a/LICENSE.md
 +++ b/LICENSE.md
 @@ -4,9 +4,23 @@ title: "Licenses"
@@ -172,9 +170,9 @@ index 7632871..a5643a7 100644
 +[Creative Commons
 +Attribution](https://creativecommons.org/licenses/by/4.0/) licence.
 +[Changes have been
-+made](https://github.com/RSE-Sheffield/fair4rs-lesson-setup) to adapt the
-+template to the specific context of the University of Sheffield's FAIR
-+for Research Software training programme.
++made](https://github.com/RSE-Sheffield/fair4rs-lesson-setup) to adapt
++the template to the specific context of the University of Sheffield's
++FAIR for Research Software training programme.
 +
 +<!-- #FIXME include reference/attribution for any materials derived
 +from other sources -->
@@ -211,19 +209,28 @@ index 7632871..a5643a7 100644
 -Except where otherwise noted, the example programs and other software provided
 -by The Carpentries are made available under the [OSI][osi]-approved [MIT
 -license][mit-license].
-+Except where otherwise noted, the example programs and other software
-+provided in this work are made available under the [OSI][osi]-approved
-+[MIT license][mit-license].
-+
-+Copyright (c) The University of Sheffield
+++Except where otherwise noted, the example programs and other software
+++provided in this work are made available under the [OSI][osi]-approved
+++[MIT license][mit-license].
+++
+++Copyright (c) The University of Sheffield
  
  Permission is hereby granted, free of charge, to any person obtaining a copy of
  this software and associated documentation files (the "Software"), to deal in
 diff --git a/config.yaml b/config.yaml
-index b3bfd79..3dd58dd 100644
+index 82b3311..07bfd7f 100644
 --- a/config.yaml
 +++ b/config.yaml
-@@ -17,11 +17,12 @@ title: 'Lesson Title' # FIXME
+@@ -11,7 +11,7 @@
+ # incubator: The Carpentries Incubator
+ # Note that you can also use a custom carpentry type. For more info,
+ # see the documentation: https://carpentries.github.io/sandpaper-docs/editing.html
+-carpentry: 'incubator'
++# carpentry: 'incubator'
+ 
+ # Custom carpentry description
+ # This will be used as the alt text for the logo
+@@ -24,12 +24,13 @@ title: 'Lesson Title' # FIXME
  created: ~ # FIXME
  
  # Comma-separated list of keywords for the lesson
@@ -231,14 +238,15 @@ index b3bfd79..3dd58dd 100644
 +keywords: 'software, lesson, The Carpentries, FAIR4RS' # FIXME
  
  # Life cycle stage of the lesson
- # possible values: pre-alpha, alpha, beta, stable
+ # refer to <https://docs.carpentries.org/resources/curriculum/lesson-life-cycle.html> for details
+ # possible values: pre-alpha, alpha, beta, stable, retired
 -life_cycle: 'pre-alpha' # FIXME
 +# (the default, pre-alpha, is the appropriate for brand new lessons)
 +life_cycle: 'pre-alpha'
  
  # License of the lesson
  license: 'CC-BY 4.0'
-@@ -33,7 +34,11 @@ source: 'https://github.com/carpentries/workbench-template-md' # FIXME
+@@ -41,7 +42,11 @@ source: 'https://github.com/carpentries/workbench-template-md' # FIXME
  branch: 'main'
  
  # Who to contact if there are any issues
@@ -251,7 +259,7 @@ index b3bfd79..3dd58dd 100644
  
  # Navigation ------------------------------------------------
  #
-@@ -74,5 +79,4 @@ profiles:
+@@ -82,5 +87,4 @@ profiles:
  #
  # This space below is where custom yaml items (e.g. pinning
  # sandpaper and varnish versions) should live
