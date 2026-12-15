@@ -221,15 +221,6 @@ diff --git a/config.yaml b/config.yaml
 index 82b3311..07bfd7f 100644
 --- a/config.yaml
 +++ b/config.yaml
-@@ -11,7 +11,7 @@
- # incubator: The Carpentries Incubator
- # Note that you can also use a custom carpentry type. For more info,
- # see the documentation: https://carpentries.github.io/sandpaper-docs/editing.html
--carpentry: 'incubator'
-+# carpentry: 'incubator'
- 
- # Custom carpentry description
- # This will be used as the alt text for the logo
 @@ -24,12 +24,13 @@ title: 'Lesson Title' # FIXME
  created: ~ # FIXME
  
