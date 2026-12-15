@@ -67,6 +67,14 @@ from the Carpentries Workbench Template. Checking the 'Include all
 branches' option will save some time waiting for the first website
 build when your new repository is initialised.
 
+### GitHub actions
+
+The Carpentries template includes some built-in actions to create a lesson 
+website. At the time of writing one of the actions involves creating a PR to 
+update a version number. This action will fail if the repository does not 
+allow GitHub Actions to create pull requests. Look for the branch created by
+the action and merge manually to get around this problem.
+
 ## Clone the lesson repository
 
 Clone the lesson repository to a suitable location on your local computer:
@@ -179,7 +187,7 @@ sure that the _Source_ is `Deploy from branch` (the default) and
 `gh-pages` is selected as the branch to build from. If no
 `gh-pages` branch is available, check *Actions* to see if the first
 website build workflows are still running. The branch should become
-available when those have completed.
+available when those have completed successfully.
 
 Once you've activated GitHub Pages, content pushed to the repository
 will be deployed automatically by GitHub Actions. You can view the
